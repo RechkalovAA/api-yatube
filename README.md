@@ -2,6 +2,9 @@
 
 REST API для бэкенда Yatube: посты, группы и комментарии. Аутентификация по токену (TokenAuthentication).
 
+**Автор:** RechkalovAA  
+**Репозиторий:** [https://github.com/RechkalovAA/api-yatube](https://github.com/RechkalovAA/api-yatube)
+
 ## Стек
 
 - Python 3.12+
